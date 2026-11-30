@@ -1,4 +1,4 @@
-# DevPath
+# DEVELOPMENT AND PILOT IMPLEMENTATION OF AN AI-ENHANCED GAMIFIED STUDENT PORTFOLIO PLATFORM WITH PERSONALIZED LEARNING PATH SUGGESTIONS FOR BSCS AND BSIT
 
 DevPath is an AI-enhanced and gamified student portfolio platform for BSCS and BSIT students. It connects to GitHub, organizes repository-based portfolio evidence, generates personalized learning-path suggestions, and tracks progress through experience points, levels, badges, and achievements.
 
